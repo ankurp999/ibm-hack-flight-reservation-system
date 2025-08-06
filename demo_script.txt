@@ -1,0 +1,74 @@
+AIRLINE RESERVATION SYSTEM DEMO SCRIPT
+=====================================
+
+This demo will showcase all the features of the airline reservation system.
+
+1. First, run the program:
+   ./airline_system
+
+2. View available flights:
+   Choose option 4 to see all available flights with their details
+
+3. Book a ticket:
+   Choose option 1
+   User ID: user1 (John Doe - Gold tier member)
+   Flight ID: AA101
+   Passenger Name: John Doe
+   Meal: 1 (Vegetarian)
+   Baggage Weight: 25
+
+4. Book another ticket to show dynamic pricing:
+   Choose option 1
+   User ID: user2 (Jane Smith - Silver tier member)
+   Flight ID: AA101 (same flight to show seat reduction)
+   Passenger Name: Jane Smith
+   Meal: 2 (Non-Vegetarian)
+   Baggage Weight: 30
+
+5. View bookings:
+   Choose option 5
+   User ID: user1
+
+6. Modify a ticket:
+   Choose option 2
+   Enter a booking ID from the previous step
+   New Flight ID: UA201 (to change to a different flight)
+
+7. Generate reports:
+   Choose option 6 to see:
+   - Most popular routes
+   - Busiest flights
+   - Total revenue
+
+8. Multi-user simulation:
+   Choose option 7 to demonstrate thread safety
+   This will simulate 5 users booking the same flight simultaneously
+
+9. Register a new user:
+   Choose option 8
+   User ID: testuser
+   Name: Test User
+   Email: test@example.com
+
+10. Cancel a ticket:
+    Choose option 3
+    Enter a booking ID to cancel and get refund
+
+11. Save data:
+    Choose option 9 to save all data to files
+
+12. Exit:
+    Choose option 0 to exit the program
+
+KEY FEATURES DEMONSTRATED:
+=========================
+✓ Dynamic Pricing: Prices increase based on seat availability and days to departure
+✓ User Tiers: Gold/Silver users get discounts
+✓ Thread Safety: Multi-user simulation with mutex protection
+✓ Real-time Seat Management: Seat availability updates in real-time
+✓ Meal and Baggage Add-ons: Additional fees for services
+✓ File Persistence: Data saved to and loaded from files
+✓ Custom Priority Queue: Implementation without STL
+✓ Comprehensive Reporting: Popular routes, revenue analysis
+✓ OOP Design: Proper encapsulation and inheritance
+✓ Memory Management: Safe handling of resources
